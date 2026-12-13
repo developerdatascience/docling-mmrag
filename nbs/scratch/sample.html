@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8"/>
+<title>sample</title>
+<meta name="generator" content="Docling HTML Serializer"/>
+<style>
+    html {
+        background-color: #f5f5f5;
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+    }
+    body {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 2rem;
+        background-color: white;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h1, h2, h3, h4, h5, h6 {
+        color: #333;
+        margin-top: 1.5em;
+        margin-bottom: 0.5em;
+    }
+    h1 {
+        font-size: 2em;
+        border-bottom: 1px solid #eee;
+        padding-bottom: 0.3em;
+    }
+    table {
+        border-collapse: collapse;
+        margin: 1em 0;
+        width: 100%;
+    }
+    th, td {
+        border: 1px solid #ddd;
+        padding: 8px;
+        text-align: left;
+    }
+    th {
+        background-color: #f2f2f2;
+        font-weight: bold;
+    }
+    figure {
+        margin: 1.5em 0;
+        text-align: center;
+    }
+    figcaption {
+        color: #666;
+        font-style: italic;
+        margin-top: 0.5em;
+    }
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+    pre {
+        background-color: #f6f8fa;
+        border-radius: 3px;
+        padding: 1em;
+        overflow: auto;
+    }
+    code {
+        font-family: monospace;
+        background-color: #f6f8fa;
+        padding: 0.2em 0.4em;
+        border-radius: 3px;
+    }
+    pre code {
+        background-color: transparent;
+        padding: 0;
+    }
+    .formula {
+        text-align: center;
+        padding: 0.5em;
+        margin: 1em 0;
+        background-color: #f9f9f9;
+    }
+    .formula-not-decoded {
+        text-align: center;
+        padding: 0.5em;
+        margin: 1em 0;
+        background: repeating-linear-gradient(
+            45deg,
+            #f0f0f0,
+            #f0f0f0 10px,
+            #f9f9f9 10px,
+            #f9f9f9 20px
+        );
+    }
+    .page-break {
+        page-break-after: always;
+        border-top: 1px dashed #ccc;
+        margin: 2em 0;
+    }
+    .key-value-region {
+        background-color: #f9f9f9;
+        padding: 1em;
+        border-radius: 4px;
+        margin: 1em 0;
+    }
+    .key-value-region dt {
+        font-weight: bold;
+    }
+    .key-value-region dd {
+        margin-left: 1em;
+        margin-bottom: 0.5em;
+    }
+    .form-container {
+        border: 1px solid #ddd;
+        padding: 1em;
+        border-radius: 4px;
+        margin: 1em 0;
+    }
+    .form-item {
+        margin-bottom: 0.5em;
+    }
+    .image-classification {
+        font-size: 0.9em;
+        color: #666;
+        margin-top: 0.5em;
+    }
+    details.docling-meta {
+        margin: 0.5em 0;
+        font-size: 0.9em;
+        text-align: left;
+    }
+    figure details.docling-meta {
+        text-align: left;
+    }
+    details.docling-meta > summary {
+        cursor: pointer;
+        color: #555;
+        font-style: italic;
+        padding: 2px 6px;
+    }
+    .docling-meta-field {
+        background-color: #f0f0f0;
+        border-left: 3px solid #ccc;
+        padding: 6px 10px;
+        margin: 4px 0 4px 1em;
+        border-radius: 3px;
+        text-align: left;
+    }
+    .docling-meta-field-label {
+        font-weight: bold;
+        color: #444;
+    }
+    pre.docling-meta-code {
+        background-color: #1e1e1e;
+        color: #d4d4d4;
+        border-radius: 4px;
+        padding: 10px 12px;
+        margin: 6px 0;
+        overflow-x: auto;
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+        font-size: 0.85em;
+        line-height: 1.45;
+        white-space: pre;
+        tab-size: 4;
+    }
+    pre.docling-meta-code code {
+        background: transparent;
+        border: none;
+        padding: 0;
+        color: inherit;
+        font-family: inherit;
+        font-size: inherit;
+        display: block;
+        white-space: pre;
+    }
+</style>
+</head>
+<body>
+<div class='page'>
+<figure><img src="data:image/png;base64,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"></figure>
+<h2>This is a simple PDF file. Fun fun fun.</h2>
+<p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Phasellus facilisis odio sed mi. Curabitur suscipit. Nullam vel nisi. Etiam semper ipsum ut lectus. Proin aliquam, erat eget pharetra commodo, eros mi condimentum quam, sed commodo justo quam ut velit. Integer a erat. Cras laoreet ligula cursus enim. Aenean scelerisque velit et tellus. Vestibulum dictum aliquet sem. Nulla facilisi. Vestibulum accumsan ante vitae elit. Nulla erat dolor, blandit in, rutrum quis, semper pulvinar, enim. Nullam varius congue risus. Vivamus sollicitudin, metus ut interdum eleifend, nisi tellus pellentesque elit, tristique accumsan eros quam et risus. Suspendisse libero odio, mattis sit amet, aliquet eget, hendrerit vel, nulla. Sed vitae augue. Aliquam erat volutpat. Aliquam feugiat vulputate nisl. Suspendisse quis nulla pretium ante pretium mollis. Proin velit ligula, sagittis at, egestas a, pulvinar quis, nisl. Pellentesque sit amet lectus. Praesent pulvinar, nunc quis iaculis sagittis, justo quam lobortis tortor, sed vestibulum dui metus venenatis est. Nunc cursus ligula. Nulla facilisi. Phasellus ullamcorper consectetuer ante. Duis tincidunt, urna id condimentum luctus, nibh ante vulputate sapien, id sagittis massa orci ut enim. Pellentesque vestibulum convallis sem. Nulla consequat quam ut nisl. Nullam est. Curabitur tincidunt dapibus lorem. Proin velit turpis, scelerisque sit amet, iaculis nec, rhoncus ac, ipsum. Phasellus lorem arcu, feugiat eu, gravida eu, consequat molestie, ipsum. Nullam vel est ut ipsum volutpat feugiat. Aenean pellentesque. In mauris. Pellentesque dui nisi, iaculis eu, rhoncus in, venenatis ac, ante. Ut odio justo, scelerisque vel, facilisis non, commodo a, pede. Cras nec massa sit amet tortor volutpat varius. Donec lacinia, neque a luctus aliquet, pede massa imperdiet ante, at varius lorem pede sed sapien. Fusce erat nibh, aliquet in, eleifend eget, commodo eget, erat. Fusce consectetuer. Cras risus tortor, porttitor nec, tristique sed, convallis semper, eros. Fusce vulputate ipsum a mauris. Phasellus mollis. Curabitur sed urna. Aliquam nec sapien non nibh pulvinar convallis. Vivamus facilisis augue quis quam. Proin cursus aliquet metus. Suspendisse lacinia. Nulla at tellus ac turpis eleifend scelerisque. Maecenas a pede vitae enim commodo interdum. Donec odio. Sed sollicitudin dui vitae justo. Morbi elit nunc, facilisis a, mollis a, molestie at, lectus. Suspendisse eget mauris eu tellus molestie cursus. Duis ut magna at justo dignissim condimentum. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Vivamus varius. Ut sit amet diam suscipit mauris ornare aliquam. Sed varius. Duis arcu. Etiam tristique massa eget dui. Phasellus congue. Aenean est erat, tincidunt eget, venenatis quis, commodo at, quam.</p>
+</div>
+</body>
+</html>

@@ -1,0 +1,25 @@
+"<doctag><page_header><loc_42><loc_33><loc_55><loc_38>454</page_header>\n<page_header><loc_157><loc_33><loc_337><loc_38>O.\
+  \ Sanni, A.P.I. Popoola / Data in Brief 22 (2019) 451-457</page_header>\n<picture><loc_118><loc_49><loc_375><loc_167><caption><loc_45><loc_173><loc_449><loc_178>Fig.\
+  \ 4. Anodic and cathodic polarization curve of stainless steel in 0.5 M H2SO4 solution\
+  \ in the presence and absence of ES.</caption></picture>\n<otsl><loc_41><loc_203><loc_452><loc_267><ched>Inhibitor\
+  \ concentration (g)<ched>bc (V/dec)<ched>ba (V/dec)<ched>Ecorr (V)<ched>icorr (A/cm\
+  \ 2 )<ched>Polarization resistance (\u03A9)<ched>Corrosion rate (mm/year)<nl><fcel>0<fcel>0.0335<fcel>0.0409<fcel>\uFFFD\
+  0.9393<fcel>0.0003<fcel>24.0910<fcel>2.8163<nl><fcel>2<fcel>1.9460<fcel>0.0596<fcel>\uFFFD\
+  0.8276<fcel>0.0002<fcel>121.440<fcel>1.5054<nl><fcel>4<fcel>0.0163<fcel>0.2369<fcel>\uFFFD\
+  0.8825<fcel>0.0001<fcel>42.121<fcel>0.9476<nl><fcel>6<fcel>0.3233<fcel>0.0540<fcel>\uFFFD\
+  0.8027<fcel>5.39E-05<fcel>373.180<fcel>0.4318<nl><fcel>8<fcel>0.1240<fcel>0.0556<fcel>\uFFFD\
+  0.5896<fcel>5.46E-05<fcel>305.650<fcel>0.3772<nl><fcel>10<fcel>0.0382<fcel>0.0086<fcel>\uFFFD\
+  0.5356<fcel>1.24E-05<fcel>246.080<fcel>0.0919<nl><caption><loc_42><loc_190><loc_410><loc_201>Table\
+  \ 1 Potentiodynamic polarization data for stainless steel in the absence and presence\
+  \ of ES in 0.5 M H2SO4 solution.</caption></otsl>\n<text><loc_42><loc_278><loc_451><loc_342>The\
+  \ plot of inhibitor concentration over degree of surface coverage versus inhibitor\
+  \ concentration gives a straight line as shown in Fig. 5. The strong correlation\
+  \ reveals that egg shell adsorption on stainless surface in 0.5 M H2SO4 follow Langmuir\
+  \ adsorption isotherm. Figs. 6-8 show the SEM/EDX surface morphology analysis of\
+  \ stainless steel. Figs. 7 and 8 are the SEM/EDX images of the stainless steel specimens\
+  \ without and with inhibitor after weight loss experiment in sulphuric acid medium.\
+  \ The stainless steel surface corrosion product layer in the absence of inhibitor\
+  \ was porous and as a result gives no corrosion protection. With the presence of\
+  \ ES, corrosion damage was minimized, with an evidence of ES present on the metal\
+  \ surface as shown in Fig. 8.</text>\n<picture><loc_118><loc_354><loc_377><loc_451><caption><loc_175><loc_458><loc_319><loc_462>Fig.\
+  \ 5. Langmuir adsorption isotherm of ES.</caption></picture>\n</doctag>"
